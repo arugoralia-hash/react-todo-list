@@ -1,0 +1,15 @@
+header {
+    min-height: 20dvh;
+    width: 100%;
+    color: white;
+    box-shadow: 0px -10px 50px black;
+    margin: 0px;
+}
+
+h1 {
+    margin: 0px;
+}
+
+body {
+    margin: 0px;
+}
